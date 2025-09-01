@@ -1,0 +1,318 @@
+/* Responsive Utilities for Treez Enterprise Website */
+
+/* Mobile-first responsive breakpoints */
+/* sm: 640px, md: 768px, lg: 1024px, xl: 1280px, 2xl: 1536px */
+
+/* Responsive typography */
+.text-responsive-xs {
+  font-size: 0.75rem; /* 12px */
+}
+
+.text-responsive-sm {
+  font-size: 0.875rem; /* 14px */
+}
+
+.text-responsive-base {
+  font-size: 1rem; /* 16px */
+}
+
+.text-responsive-lg {
+  font-size: 1.125rem; /* 18px */
+}
+
+.text-responsive-xl {
+  font-size: 1.25rem; /* 20px */
+}
+
+.text-responsive-2xl {
+  font-size: 1.5rem; /* 24px */
+}
+
+.text-responsive-3xl {
+  font-size: 1.875rem; /* 30px */
+}
+
+.text-responsive-4xl {
+  font-size: 2.25rem; /* 36px */
+}
+
+.text-responsive-5xl {
+  font-size: 3rem; /* 48px */
+}
+
+/* Responsive spacing */
+.space-responsive-xs {
+  gap: 0.5rem; /* 8px */
+}
+
+.space-responsive-sm {
+  gap: 0.75rem; /* 12px */
+}
+
+.space-responsive-md {
+  gap: 1rem; /* 16px */
+}
+
+.space-responsive-lg {
+  gap: 1.5rem; /* 24px */
+}
+
+.space-responsive-xl {
+  gap: 2rem; /* 32px */
+}
+
+/* Responsive padding */
+.p-responsive-xs {
+  padding: 0.5rem; /* 8px */
+}
+
+.p-responsive-sm {
+  padding: 0.75rem; /* 12px */
+}
+
+.p-responsive-md {
+  padding: 1rem; /* 16px */
+}
+
+.p-responsive-lg {
+  padding: 1.5rem; /* 24px */
+}
+
+.p-responsive-xl {
+  padding: 2rem; /* 32px */
+}
+
+/* Responsive margins */
+.m-responsive-xs {
+  margin: 0.5rem; /* 8px */
+}
+
+.m-responsive-sm {
+  margin: 0.75rem; /* 12px */
+}
+
+.m-responsive-md {
+  margin: 1rem; /* 16px */
+}
+
+.m-responsive-lg {
+  margin: 1.5rem; /* 24px */
+}
+
+.m-responsive-xl {
+  margin: 2rem; /* 32px */
+}
+
+/* Responsive grid layouts */
+.grid-responsive-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid-responsive-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-responsive-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-responsive-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Mobile-specific improvements */
+@media (max-width: 639px) {
+  /* Ensure buttons are full width on mobile */
+  .btn-mobile-full {
+    width: 100%;
+  }
+  
+  /* Reduce padding on mobile */
+  .p-mobile-reduced {
+    padding: 0.75rem;
+  }
+  
+  /* Stack elements vertically on mobile */
+  .stack-mobile {
+    flex-direction: column;
+  }
+  
+  /* Center text on mobile */
+  .text-center-mobile {
+    text-align: center;
+  }
+  
+  /* Reduce margins on mobile */
+  .m-mobile-reduced {
+    margin: 0.5rem;
+  }
+}
+
+/* Tablet improvements */
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Medium padding for tablets */
+  .p-tablet-medium {
+    padding: 1rem;
+  }
+  
+  /* Medium margins for tablets */
+  .m-tablet-medium {
+    margin: 1rem;
+  }
+}
+
+/* Desktop improvements */
+@media (min-width: 1024px) {
+  /* Larger spacing for desktop */
+  .p-desktop-large {
+    padding: 1.5rem;
+  }
+  
+  /* Larger margins for desktop */
+  .m-desktop-large {
+    margin: 1.5rem;
+  }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+  /* Larger touch targets */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Better spacing for touch */
+  .touch-spacing {
+    gap: 1rem;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Ensure crisp text on high DPI */
+  .text-crisp {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-break {
+    page-break-before: always;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .dark-mode-support {
+    background-color: #1f2937;
+    color: #f9fafb;
+  }
+}
+
+/* Focus styles for better accessibility */
+.focus-visible:focus {
+  outline: 2px solid #10b981;
+  outline-offset: 2px;
+}
+
+/* Responsive container */
+.container-responsive {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-responsive {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-responsive {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Responsive navigation improvements */
+.nav-mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  z-index: 50;
+}
+
+/* Responsive image handling */
+.img-responsive {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsive table */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Responsive form improvements */
+.form-responsive {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .form-responsive {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+/* Responsive card grid */
+.card-grid-responsive {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .card-grid-responsive {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid-responsive {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .card-grid-responsive {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
