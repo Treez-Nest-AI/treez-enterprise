@@ -77,7 +77,7 @@ export function LoadingPage({ message = "Loading...", showProgress = true }: Loa
             Treez Enterprise
           </h1>
           <p className="text-sm sm:text-base text-slate-600 animate-fade-in-up animation-delay-200">
-            Software Development & Smart Home Solutions
+            Software Development & Real Estate Solutions
           </p>
         </div>
 
