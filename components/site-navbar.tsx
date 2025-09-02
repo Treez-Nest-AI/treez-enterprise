@@ -11,6 +11,10 @@ const links = [
   { href: "/services", label: "Services" },
   { href: "/career", label: "Career" },
   { href: "/contact", label: "Contact" },
+  ...(process.env.NODE_ENV === 'development' ? [
+    { href: "/loading-demo", label: "Loading Demo" },
+    { href: "/test-loading", label: "Test Loading" }
+  ] : []),
 ]
 
 export function SiteNavbar() {
