@@ -233,8 +233,8 @@ export default function Page() {
               style={{ animationDelay: process.delay }}
             >
               {/* Step Number */}
-              <div className="absolute -top-3 -left-3 h-12 w-12 rounded-2xl bg-gradient-to-r from-slate-800 to-slate-900 flex items-center justify-center shadow-lg">
-                <span className="text-white font-bold text-sm">{process.step}</span>
+              <div className="absolute -top-3 -left-3 h-8 w-8 rounded-lg bg-gradient-to-r from-slate-100 to-slate-200 flex items-center justify-center shadow-sm border border-slate-300">
+                <span className="text-slate-700 font-semibold text-xs">{process.step}</span>
               </div>
 
               {/* Icon */}
@@ -282,35 +282,79 @@ export default function Page() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 gap-4">
-          {[
-            { name: "TypeScript", icon: "TS", color: "from-blue-500 to-blue-600", shape: "rounded-2xl", delay: "0ms" },
-            { name: "Next.js", icon: "N", color: "from-gray-800 to-gray-900", shape: "rounded-full", delay: "100ms" },
-            { name: "React Native", icon: "RN", color: "from-cyan-500 to-blue-500", shape: "rounded-lg", delay: "200ms" },
-            { name: "PostgreSQL", icon: "PG", color: "from-blue-600 to-indigo-600", shape: "rounded-3xl", delay: "300ms" },
-            { name: "Prisma", icon: "P", color: "from-indigo-500 to-purple-500", shape: "rounded-xl", delay: "400ms" },
-            { name: "Tailwind CSS", icon: "T", color: "from-teal-500 to-cyan-500", shape: "rounded-2xl", delay: "500ms" },
-            { name: "AI SDK", icon: "AI", color: "from-purple-500 to-pink-500", shape: "rounded-full", delay: "600ms" },
-            { name: "Cloud & CI/CD", icon: "☁", color: "from-orange-500 to-red-500", shape: "rounded-lg", delay: "700ms" },
-          ].map((tech, index) => (
-            <div
-              key={tech.name}
-              className="group relative bg-white/80 backdrop-blur-sm rounded-xl p-4 border shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 animate-fade-in-up"
-              style={{ animationDelay: tech.delay }}
-            >
-              <div className="flex flex-col items-center text-center space-y-3">
-                <div className={`h-12 w-12 ${tech.shape} bg-gradient-to-r ${tech.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
-                  <span className="text-white font-bold text-lg">{tech.icon}</span>
+        {/* Tech Stack Carousel */}
+        <div className="relative overflow-hidden">
+          <div className="flex animate-scroll-x">
+            {/* First Row */}
+            <div className="flex space-x-4 mb-4 min-w-max">
+              {[
+                { name: "TypeScript", icon: "TS", color: "from-blue-500 to-blue-600", shape: "rounded-2xl" },
+                { name: "Next.js", icon: "N", color: "from-gray-800 to-gray-900", shape: "rounded-full" },
+                { name: "React Native", icon: "RN", color: "from-cyan-500 to-blue-500", shape: "rounded-lg" },
+                { name: "PostgreSQL", icon: "PG", color: "from-blue-600 to-indigo-600", shape: "rounded-3xl" },
+                { name: "Prisma", icon: "P", color: "from-indigo-500 to-purple-500", shape: "rounded-xl" },
+                { name: "Tailwind CSS", icon: "T", color: "from-teal-500 to-cyan-500", shape: "rounded-2xl" },
+                { name: "AI SDK", icon: "AI", color: "from-purple-500 to-pink-500", shape: "rounded-full" },
+                { name: "Cloud & CI/CD", icon: "☁", color: "from-orange-500 to-red-500", shape: "rounded-lg" },
+                { name: "Java", icon: "J", color: "from-red-500 to-orange-500", shape: "rounded-xl" },
+                { name: "Python", icon: "PY", color: "from-yellow-500 to-orange-500", shape: "rounded-2xl" },
+                { name: "SQL", icon: "SQL", color: "from-green-500 to-emerald-500", shape: "rounded-lg" },
+                { name: ".NET", icon: ".NET", color: "from-purple-600 to-indigo-600", shape: "rounded-3xl" },
+              ].map((tech, index) => (
+                <div
+                  key={`row1-${tech.name}`}
+                  className="group relative bg-white/80 backdrop-blur-sm rounded-xl p-3 border shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex-shrink-0 w-24"
+                >
+                  <div className="flex flex-col items-center text-center space-y-2">
+                    <div className={`h-10 w-10 ${tech.shape} bg-gradient-to-r ${tech.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                      <span className="text-white font-bold text-sm">{tech.icon}</span>
+                    </div>
+                    <span className="text-xs font-medium text-slate-700 group-hover:text-slate-900 transition-colors">
+                      {tech.name}
+                    </span>
+                  </div>
+                  
+                  {/* Hover Effect */}
+                  <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-emerald-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
-                <span className="text-sm font-medium text-slate-700 group-hover:text-slate-900 transition-colors">
-                  {tech.name}
-                </span>
-              </div>
-              
-              {/* Hover Effect */}
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-emerald-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              ))}
             </div>
-          ))}
+            
+            {/* Second Row */}
+            <div className="flex space-x-4 min-w-max">
+              {[
+                { name: "AI & ML", icon: "ML", color: "from-pink-500 to-rose-500", shape: "rounded-2xl" },
+                { name: "LLM", icon: "LLM", color: "from-indigo-500 to-purple-500", shape: "rounded-full" },
+                { name: "AWS", icon: "AWS", color: "from-orange-500 to-yellow-500", shape: "rounded-lg" },
+                { name: "Azure", icon: "AZ", color: "from-blue-500 to-cyan-500", shape: "rounded-xl" },
+                { name: "Generative AI", icon: "GAI", color: "from-purple-500 to-pink-500", shape: "rounded-3xl" },
+                { name: "Docker", icon: "🐳", color: "from-blue-600 to-indigo-600", shape: "rounded-2xl" },
+                { name: "Kubernetes", icon: "K8s", color: "from-blue-500 to-cyan-500", shape: "rounded-lg" },
+                { name: "GraphQL", icon: "GQL", color: "from-pink-500 to-purple-500", shape: "rounded-xl" },
+                { name: "Redis", icon: "R", color: "from-red-500 to-pink-500", shape: "rounded-2xl" },
+                { name: "MongoDB", icon: "M", color: "from-green-500 to-emerald-500", shape: "rounded-full" },
+                { name: "Node.js", icon: "N", color: "from-green-600 to-emerald-600", shape: "rounded-lg" },
+                { name: "Vue.js", icon: "V", color: "from-emerald-500 to-teal-500", shape: "rounded-2xl" },
+              ].map((tech, index) => (
+                <div
+                  key={`row2-${tech.name}`}
+                  className="group relative bg-white/80 backdrop-blur-sm rounded-xl p-3 border shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex-shrink-0 w-24"
+                >
+                  <div className="flex flex-col items-center text-center space-y-2">
+                    <div className={`h-10 w-10 ${tech.shape} bg-gradient-to-r ${tech.color} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                      <span className="text-white font-bold text-sm">{tech.icon}</span>
+                    </div>
+                    <span className="text-xs font-medium text-slate-700 group-hover:text-slate-900 transition-colors">
+                      {tech.name}
+                    </span>
+                  </div>
+                  
+                  {/* Hover Effect */}
+                  <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-emerald-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Additional Tech Info */}

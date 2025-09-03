@@ -5,21 +5,21 @@ const tech = [
   { 
     title: "AI Tools Development", 
     desc: "Custom LLM workflows, automation, and domain-specific assistants.",
-    image: "/developer-coding-ai-applications.png",
+    image: "/Ai-Dev.png",
     shape: "rounded-2xl",
     // color: "from-purple-500 to-pink-500"
   },
   { 
     title: "Mobile App Development", 
     desc: "iOS and Android apps with robust APIs and analytics.",
-    image: "/team-collaborating-in-office.png",
+    image: "/Mobile-Apps.png",
     shape: "rounded-2xl",
     // color: "from-blue-500 to-cyan-500"
   },
   { 
     title: "Website & Platform", 
     desc: "High-performance web platforms with modern stacks.",
-    image: "/modern-office-collaboration.png",
+    image: "/Web-Dev.png",
     shape: "rounded-2xl",
     // color: "from-emerald-500 to-teal-500"
   },
@@ -29,21 +29,21 @@ const smartHome = [
   { 
     title: "Home Automation", 
     desc: "Smart lighting, security systems, and IoT device integration.",
-    image: "/modern-commercial-building.png",
+    image: "/Home-Auto.png",
     shape: "rounded-2xl",
     // color: "from-orange-500 to-red-500"
   },
   { 
     title: "Interior Designing", 
     desc: "Modern, functional, and aesthetically pleasing space design.",
-    image: "/contemporary-real-estate-building-exterior.png",
+    image: "/Interior.png",
     shape: "rounded-2xl",
     // color: "from-pink-500 to-rose-500"
   },
   { 
     title: "Channel Partner", 
     desc: "Strategic partnerships and distribution network solutions.",
-    image: "/team-collaborating-in-office.png",
+    image: "/Channel-Partner.png",
     shape: "rounded-2xl",
     // color: "from-indigo-500 to-purple-500"
   },

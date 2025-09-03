@@ -36,42 +36,42 @@ export function ServicesGrids() {
     { 
       title: "AI Tools & Automation", 
       desc: "LLM agents, data pipelines, process automation.",
-      image: "/developer-coding-ai-applications.png",
+      image: "/Ai-Dev.png",
       shape: "rounded-2xl",
       // color: "from-purple-500 to-pink-500"
     },
     { 
       title: "Mobile Development", 
       desc: "Native and cross-platform apps with analytics.",
-      image: "/team-collaborating-in-office.png",
+      image: "/Mobile-Apps.png",
       shape: "rounded-2xl",
       // color: "from-blue-500 to-cyan-500"
     },
     { 
       title: "Web Platforms", 
       desc: "SEO-friendly, accessible, and blazing fast.",
-      image: "/modern-office-collaboration.png",
+      image: "/Web-Dev.png",
       shape: "rounded-2xl",
       // color: "from-emerald-500 to-teal-500"
     },
     { 
       title: "Cloud & DevOps", 
       desc: "CI/CD, observability, and infrastructure-as-code.",
-      image: "/developer-coding-on-laptop-in-modern-office.png",
+      image: "/DevOps.png",
       shape: "rounded-2xl",
       // color: "from-indigo-500 to-purple-500"
     },
     { 
       title: "UI/UX Design", 
       desc: "User research, wireframes, and polished design systems.",
-      image: "/modern-commercial-building.png",
+      image: "/UIUX.png",
       shape: "rounded-2xl",
       // color: "from-orange-500 to-red-500"
     },
     { 
       title: "Systems Integration", 
       desc: "APIs, auth, and third-party integrations.",
-      image: "/contemporary-real-estate-building-exterior.png",
+      image: "/API.png",
       shape: "rounded-2xl",
       // color: "from-teal-500 to-cyan-500"
     },
@@ -81,22 +81,22 @@ export function ServicesGrids() {
     { 
       title: "Home Automation", 
       desc: "Smart lighting, security systems, IoT device integration, and energy management.",
-      image: "/modern-commercial-building.png",
+      image: "/Home-Auto.png",
       shape: "rounded-2xl",
       // color: "from-orange-500 to-red-500"
     },
     { 
       title: "Interior Designing", 
       desc: "Modern, functional, and aesthetically pleasing space design solutions.",
-      image: "/contemporary-real-estate-building-exterior.png",
+      image: "/Interior.png",
       shape: "rounded-2xl",
       // color: "from-pink-500 to-rose-500"
     },
     { 
       title: "Channel Partner", 
       desc: "Strategic partnerships, distribution networks, and business development.",
-      image: "/team-collaborating-in-office.png",
-      shape: "rounded-2xl",
+      image: "/Channel-Partner.png",
+      shape: "rounded-2xl",   
       // color: "from-indigo-500 to-purple-500"
     },
   ]

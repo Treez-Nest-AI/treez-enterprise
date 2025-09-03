@@ -6,7 +6,7 @@ import { InitialLoading } from '@/components/initial-loading'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Treez Enterprise - Software Development & Smart Home Solutions',
+  title: 'Treez Enterprise - Software Development & Real Estate Services',
   description: 'Leading software development company specializing in AI tools, mobile applications, web platforms, and Real Estate Services. Transform your business with cutting-edge technology.',
   keywords: 'software development, AI tools, mobile apps, web development, Real Estate, smart home automation, interior design, channel partner, business solutions',
   authors: [{ name: 'Treez Enterprise' }],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Treez Enterprise - Software Development & Smart Home Solutions',
+    title: 'Treez Enterprise - Software Development & Real Estate Services',
     description: 'Leading software development company specializing in AI tools, mobile applications, web platforms, and Real Estate Services.',
     url: 'https://treezenterprise.com',
     siteName: 'Treez Enterprise',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Treez Enterprise - Software Development & Smart Home Solutions',
+    title: 'Treez Enterprise - Software Development & Real Estate Services',
     description: 'Leading software development company specializing in AI tools, mobile applications, web platforms, and Real Estate Services.',
     images: ['/logo.png'],
   },

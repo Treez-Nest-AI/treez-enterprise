@@ -13,23 +13,26 @@ export function CareerIntro() {
 
 export function OpenRoles() {
   const roles = [
-    { title: "AI Engineer", type: "Full-time", location: "Remote", desc: "Build domain-specific AI tools and agents." },
+    { title: "AI Engineer", 
+      type: "Full-time", 
+      location: "On-Site", 
+      desc: "Build domain-specific AI tools and agents." },
     {
       title: "Mobile Developer",
       type: "Full-time",
-      location: "Hybrid",
+      location: "On-Site",
       desc: "iOS/Android apps with modern UI and analytics.",
     },
     {
       title: "Product Manager",
       type: "Full-time",
-      location: "Hybrid",
+      location: "On-Site",
       desc: "Lead product strategy and development for smart home solutions and software products.",
     },
     {
       title: "UI/UX Designer",
       type: "Full-time",
-      location: "Remote",
+      location: "On-Site",
       desc: "Create intuitive and beautiful user experiences for web, mobile, and smart home applications.",
     },
   ]

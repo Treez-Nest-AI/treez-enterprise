@@ -27,7 +27,7 @@ export function SiteNavbar() {
   }, [])
 
   return (
-    <header className="w-full border-b bg-white/80 backdrop-blur sticky top-0 z-50">
+    <header className="w-full border-b bg-white sticky top-0 z-50">
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex h-18 md:h-20 items-center justify-between">
           <Logo />
